@@ -114,4 +114,4 @@ AYNI-SA---Tamagochi/
 
 ## Autoría
 
-Proyecto desarrollado para **AYNI S.A.**
+Proyecto desarrollado por **AYNI S.A.**
